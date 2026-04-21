@@ -3,7 +3,7 @@
 Repositório destinado ao Trabalho Prático da Unidade I da disciplina de **Estruturas de Dados Básicos II** do Instituto Metrópole Digital (IMD/UFRN).
 
 ## 👥 Aluno
-* **Daniel de Oliveira**
+* **Daniel de Oliveira Alen**
 
 ## 🎯 Objetivo do Projeto
 O objetivo deste projeto é implementar, medir e analisar empiricamente o tempo de execução de algoritmos clássicos de busca e ordenação, comparando os resultados obtidos na prática com suas respectivas funções assintóticas teóricas (Notação Big-O).
