@@ -51,16 +51,3 @@ O gráfico abaixo evidencia a brutal diferença de escalabilidade entre as class
 ![Merge Sort](grafico_merge_sort.png)
 
 </details>
-
----
-
-## 🚀 Como Compilar e Executar localmente
-
-### Pré-requisitos
-* Compilador C++ (GCC/G++ recomendado)
-* Python 3.x com as bibliotecas: `pandas`, `matplotlib`, `numpy`
-
-### 1. Gerar os Dados (C++)
-Compile o código-fonte otimizado:
-```bash
-g++ main.cpp -o analise -O3
